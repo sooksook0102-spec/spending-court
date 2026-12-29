@@ -37,12 +37,19 @@ export default function OpenGraphImage() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-          <div style={{ fontSize: 78, fontWeight: 900, lineHeight: 1.05 }}>
-            SUPREME COURT
-            <br />
-            OF SPENDING
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              fontSize: 78,
+              fontWeight: 900,
+              lineHeight: 1.05,
+            }}
+          >
+            <span>SUPREME COURT</span>
+            <span>OF SPENDING</span>
           </div>
-          <div style={{ fontSize: 30, color: "#444444" }}>
+          <div style={{ display: "flex", fontSize: 30, color: "#444444" }}>
             Upload your receipt. Face your sentence.
           </div>
         </div>
